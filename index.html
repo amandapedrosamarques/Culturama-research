@@ -19,35 +19,35 @@
 
                 <fieldset>
                 <legend>Personal Data</legend>
-            <label for="username">Username</label>                
-            <input type="text" name="username" required>
+            <label for="name">Username</label>                
+            <input id="name" type="text" name="username" required>
             <br>
-            <label for="userAge">Age</label>
-            <input type="number" name="userAge" min="12" max="100" required>
+            <label for="age">Age</label>
+            <input id="age" type="number" name="userAge" min="12" max="100" required>
             <br>
-            <label for="birthDate">Date of Birth</label>
-            <input type="date" name="birthDate">
+            <label for="date">Date of Birth</label>
+            <input id="date" type="date" name="birthDate">
             <br>
-            <label for="userEmail">Email</label>
-            <input type="email" name="userEmail" required>
+            <label for="email">Email</label>
+            <input id="email" type="email" name="userEmail" required>
             <br>
-            <label for="userPhone">Phone</label>
-            <input type="tel" name="userPhone" pattern="[0-9]{10}" placeholder="1234567890">
+            <label for="phone">Phone</label>
+            <input id="phone" type="tel" name="userPhone" pattern="[0-9]{10}" placeholder="1234567890">
             <br>
-            <label for="userImage">Upload your image</label>
-            <input type="file" accept="image/*" name="userImage">
+            <label for="image">Upload your image</label>
+            <input id="image" type="file" accept="image/*" name="userImage">
             <br>
                 </fieldset>
 
                 <fieldset>
                     <legend>Profile</legend>
                 <p>Gender:</p>    
-                <input type="radio" name="userGender" value="male">
-                <label for="userGender">Male</label>  
-                <input type="radio" name="userGender" value="female">
-                <label for="userGender">Female</label>
-                <input type="radio" name="userGender" value="notInformed">
-                <label for="userGender">Prefer not to say</label>
+                <input id="male" type="radio" name="userGender" value="male">
+                <label for="male">Male</label>  
+                <input id="female" type="radio" name="userGender" value="female">
+                <label for="female">Female</label>
+                <input id="notInformed" type="radio" name="userGender" value="notInformed">
+                <label for="notInformed">Prefer not to say</label>
                 <br>
                 <label for="maritalStatus">Marital Status:  </label>
                 <select name="maritalStatus">
@@ -89,12 +89,27 @@
                     <option value="tocantins">Tocantins</option>       
                 </select>
                 
-                <label for="userCity">City:</label>
-                <input type="text" name="userCity" required>
+                <label for="city">City:</label>
+                <input id="city" type="text" name="userCity" required>
 
                 </fieldset>
 
-
+                <fieldset>
+                  <legend>Habits</legend>
+                  <p>Social Media:</p>
+                <input id="instagram" type="checkbox" name="social" value="instagram">
+                <label for="instagram">Instagram</label>    
+                <br>
+                <input id="facebook" type="checkbox" name="social" value="facebook">
+                <label for="facebook">Facebook</label>
+                <br>
+                <input id="x" type="checkbox" name="social" value="x">
+                <label for="x">X</label>
+                <br>
+                <input id="linkedin" type="checkbox" name="social" value="linkedin">
+                <label for="linkedin">Linkedin</label>
+                </fieldset>    
+                <br>
             <button type="submit">Submit</button>
             </form>
 
