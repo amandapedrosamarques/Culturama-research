@@ -14,9 +14,9 @@
     <main>
         <section>
 
-           <!-- PERSONAL DATA -->
             <form action="#" method="get">
 
+           <!-- PERSONAL DATA -->
                 <fieldset>
                 <legend>Personal Data</legend>
             <label for="name">Username</label>                
@@ -39,6 +39,7 @@
             <br>
                 </fieldset>
 
+            <!--PROFILE-->
                 <fieldset>
                     <legend>Profile</legend>
                 <p>Gender:</p>    
@@ -57,7 +58,7 @@
                     <option value="divorced">Divorced</option>
                     <option value="widowed">Widowed</option>
                 </select>
-
+                <br>
                 <label for="userState">State:</label>
                 <select name="userState">                
                     <option value="acre">Acre</option>
@@ -88,12 +89,13 @@
                     <option value="sergipe">Sergipe</option>
                     <option value="tocantins">Tocantins</option>       
                 </select>
-                
+                <br>
                 <label for="city">City:</label>
                 <input id="city" type="text" name="userCity" required>
 
                 </fieldset>
 
+            <!--HABITS-->
                 <fieldset>
                   <legend>Habits</legend>
                   <p>Social Media:</p>
@@ -122,6 +124,27 @@
                 <label for="favoriteColor">Favotite Color</label>
                 <input id="favoriteColor" type="color" name="userFavoriteColor">
                 </fieldset>    
+
+            <!--FEEDBACK-->
+                <fieldset>
+                    <legend>Feedback</legend>
+                <p>Satisfaction Scale:</p>
+                <input id="excellent" type="radio" name="feedback" value="excellent">
+                <label for="excellent">Excellent</label>
+                <br>
+                <input id="good" type="radio" name="feedback" value="good">
+                <label for="good">Good</label>
+                <br>
+                <input id="regular" type="radio" name="feedback" value="regular">
+                <label for="regular">Regular</label>
+                <br>
+                <input id="bad" type="radio" name="feedback" value="bad">
+                <label for="bad">Bad</label>
+                <br>
+                <label for="opinion">Tell us what do you think:</label>
+                <br>
+                <textarea id="opinion" placeholder="Give your opinion..." rows="10" cols="60"></textarea>
+                </fieldset>
                 <br>
             <button type="submit">Submit</button>
             </form>
