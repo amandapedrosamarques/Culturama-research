@@ -7,6 +7,44 @@
     <title>Culturama research</title>
 </head>
 <body>
-    
+    <header>
+        <h1>Culturama research</h1>
+    </header>
+
+    <main>
+        <section>
+
+           <!-- PERSONAL DATA -->
+            <form action="#" method="get">
+
+                <fieldset>
+                <legend>Personal Data</legend>
+            <label for="username">Username</label>                
+            <input type="text" name="username" required>
+            <br>
+            <label for="userAge">Age</label>
+            <input type="number" name="userAge" min="12" max="100" required>
+            <br>
+            <label for="birthDate">Date of Birth</label>
+            <input type="date" name="birthDate">
+            <br>
+            <label for="userEmail">Email</label>
+            <input type="email" name="userEmail" required>
+            <br>
+            <label for="userPhone">Phone</label>
+            <input type="tel" name="userPhone" pattern="[0-9]{10}" placeholder="1234567890">
+            <br>
+            <label for="userImage">Upload your image</label>
+            <input type="file" accept="image/*" name="userImage">
+            <br>
+
+                </fieldset>
+
+            <button type="submit">Submit</button>
+            </form>
+
+        </section>
+    </main>
+
 </body>
 </html>
