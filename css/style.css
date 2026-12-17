@@ -59,6 +59,11 @@ textarea{
     min-height: 100px;
 }
 
+p{
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
 input[type="radio"],
 input[type="checkbox"]{
     width: auto;
@@ -72,4 +77,35 @@ input[type="color"]{
 label{
     display: inline-block;
     margin-bottom: 5px;
+}
+
+input:invalid,
+select:invalid{
+    border-color: red;
+}
+
+input:valid
+select:valid{
+    border-color: green;
+}
+
+button{
+   margin-bottom: 100px;
+   width: 100px;
+   height: 30px;
+   margin-right: 10px;
+   background-color: #ffffff;
+   border: 1px soid #cccccc;
+   border-radius: 5px;
+   cursor: pointer;
+}
+
+button[type="submit"]:hover{
+    background-color: green;
+    color: #ffffff;
+}
+
+button[type="reset"]:hover{
+    background-color: orange;
+    color: #ffffff;
 }
